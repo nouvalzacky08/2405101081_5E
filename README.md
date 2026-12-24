@@ -6,7 +6,7 @@
 - NIM: 2405101081
 - Kelas: 5E
 - Program Studi: Teknik Informatika
-- Mata Kuliah: Pemrograman Web / Mobile Programming
+- Mata Kuliah: Pemrograman Web Dasar
 - Tahun Akademik: 2026/2027
 
 ## Deskripsi
