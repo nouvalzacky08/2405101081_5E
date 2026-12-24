@@ -17,15 +17,15 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum s
 
 | Modul | Topik | Source Code dan Screenshot |
 |---|---|---|
-| Modul 1 | Dasar-dasar Pemrograman & HTML | [Folder](./modul1) |
-| Modul 2 | Semantic HTML | [Folder](./modul2) |
-| Modul 3 | Form HTML | [Folder](./modul3) |
-| Modul 4 | CSS | [Folder](./modul4) |
-| Modul 5 | CSS Layouting | [Folder](./modul5) |
-| Modul 6 | Java Script | [Folder](./modul6) |
-| Modul 7 | Latihan PHP | [Folder](./modul7) |
-| Modul 8 | Koneksi Database dengan PHP | [Folder](./modul8) |
-| Modul 9 | Input Data ke Database | [Folder](./modul9) |
+| Modul 1 | Dasar-dasar Pemrograman & HTML | [Folder](./modul01) |
+| Modul 2 | Semantic HTML | [Folder](./modul02) |
+| Modul 3 | Form HTML | [Folder](./modul03) |
+| Modul 4 | CSS | [Folder](./modul04) |
+| Modul 5 | CSS Layouting | [Folder](./modul05) |
+| Modul 6 | Java Script | [Folder](./modul06) |
+| Modul 7 | Latihan PHP | [Folder](./modul07) |
+| Modul 8 | Koneksi Database dengan PHP | [Folder](./modul08) |
+| Modul 9 | Input Data ke Database | [Folder](./modul09) |
 | Modul 10 | Update dan Hapus Data | [Folder](./modul10) |
 
 ## Cara Menjalankan Aplikasi
